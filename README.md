@@ -38,6 +38,11 @@ The site shows whatever `public/data/events.json` holds: run `collect` locally, 
 accusations and press excerpts. In a fresh clone, run `bun run backfill` and `bun run collect` before rebuilding the data,
 otherwise `build.ts` writes an almost empty timeline.
 
+## Credits
+
+Photos: Wikimedia Commons, credited on each event. Conflict data: UCDP GED 26.1 (CC BY 4.0). Projects: World Bank (CC BY 4.0).
+Research: OpenAlex. Text: Wikipedia (CC BY-SA 4.0), Wikidata.
+
 ## Still to do
 
 - Replace the keyword rules with an AI classifier and measure it on hand-labelled local articles.

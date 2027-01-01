@@ -46,10 +46,8 @@ defineShortcuts({ meta_k: () => { searching.value = !searching.value } })
         <UCommandPalette :groups="groups" :placeholder="t('searchHint')" :fuse="{ resultLimit: 30, fuseOptions: { ignoreLocation: true, threshold: 0.2, ignoreDiacritics: true } }" class="h-96" close @update:open="searching = $event" />
       </template>
     </UModal>
-    <UModal v-model:open="about" :title="t('about.title')" :description="t('about.what')">
-      <template #body>
-        <div class="space-y-4"><p v-for="k in ['lanes', 'held', 'auto', 'licences']" :key="k">{{ t(`about.${k}`, { held: data?.held ?? 0 }) }}</p></div>
-      </template>
+    <UModal v-model:open="about" :title="t('title')" :description="t('about.stars')" :ui="{ description: 'text-base text-white/80' }">
+      <template #body><p class="text-lg text-balance">{{ t('about.future') }}</p></template>
     </UModal>
   </div>
 </template>
