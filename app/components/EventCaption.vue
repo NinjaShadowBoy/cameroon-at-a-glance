@@ -16,7 +16,7 @@ const related = computed(() => {
 
 <template>
   <article class="text-white" aria-live="polite">
-    <p class="text-white/70">{{ date(event) }}<span v-if="event.origin === 'seed'" class="text-white/50"> · {{ t('ai') }}</span></p>
+    <p class="text-white/70">{{ date(event) }}<span v-if="event.origin === 'seed' && !outlets.length" class="text-white/50"> · {{ t('ai') }}</span></p>
     <h2 class="mt-1 text-2xl font-bold leading-tight text-balance sm:text-4xl" :class="pick(event.title).length > 90 ? 'sm:text-2xl!' : ''" :lang="other(event.title) ?? undefined">{{ pick(event.title) }}</h2>
     <p v-if="note" class="mt-3 max-w-prose text-white/80">{{ note }}</p>
 
