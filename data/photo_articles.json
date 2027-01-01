@@ -1,1 +1,211 @@
-{"s-1884-07-14":["Gustav Nachtigal"],"s-1896":["Bamum script"],"s-1914-08-08":["Rudolf Duala Manga Bell"],"s-1916-03":["Kamerun campaign"],"s-1926":["Eugène Jamot"],"s-1931":["Ibrahim Njoya","Njoya of Bamum"],"s-1940-08-27":["Philippe Leclerc de Hauteclocque"],"s-1945-09":["Douala"],"s-1948-04-10":["Union of the Peoples of Cameroon"],"s-1956":["Ferdinand Oyono"],"s-1958-09-13":["Ruben Um Nyobé"],"s-1960-01-01":["Ahmadou Ahidjo"],"s-1960-09-20":["Headquarters of the United Nations"],"s-1960-11-03":["Félix-Roland Moumié"],"s-1961-10-01":["Reunification Monument","John Ngu Foncha"],"s-1962":["University of Yaoundé","University of Yaoundé I"],"s-1971-01-15":["Ernest Ouandié"],"s-1972":["Manu Dibango"],"s-1972-05-20":["Flag of Cameroon"],"s-1982-11-06":["Paul Biya"],"s-1984-03-18":["Théophile Abega","Cameroon national football team"],"s-1984-04-06":["1984 Cameroonian coup attempt"],"s-1986-08-21":["Lake Nyos disaster","Lake Nyos"],"s-1990-06-08":["Roger Milla"],"s-1992-10-11":["John Fru Ndi","Ni John Fru Ndi"],"s-1994-01-11":["Central African CFA franc","CFA franc"],"s-1995-12-03":["Cameroon Airlines Flight 3701","Cameroon Airlines"],"s-1998-02-14":["Yaoundé"],"s-2000-09-30":["Patrick M'Boma","Samuel Eto'o"],"s-2002-10-10":["Peace Palace"],"s-2003-10-10":["Chad–Cameroon Petroleum Development and Pipeline Project","Kribi"],"s-2004-08-23":["Françoise Mbango Etone"],"s-2007-05-05":["Kenya Airways Flight 507"],"s-2008-02-25":["2008 Cameroonian anti-government protests"],"s-2008-08-14":["Bakassi"],"s-2015-07-22":["Maroua"],"s-2016-10-06":["Anglophone Crisis"],"s-2016-10-21":["2016 Eséka train derailment","Camrail"],"s-2017-02-05":["2017 Africa Cup of Nations final","Hugo Broos"],"s-2020-10-24":["Kumba"],"s-2021-03-27":["Francis Ngannou"],"s-2022-01-09":["Olembe Stadium","2021 Africa Cup of Nations"],"s-2022-06-21":["Glencore"],"s-2024-01-22":["Malaria vaccine"],"s-2024-03-14":["Achille Mbembe"],"s-2025-03-18":["Nachtigal Hydroelectric Power Station","Sanaga River"],"s-2025-07-11":["Mandara Mountains"],"s-2025-10-26":["Issa Tchiroma"],"s-2025-12-01":["Anicet Ekane"],"s-2026-04-15":["Pope Leo XIV"],"s-2026-08-16":["Cameroon women's national football team"]}
+{
+ "s-1884-07-14": [
+  "Gustav Nachtigal"
+ ],
+ "s-1896": [
+  "Bamum script"
+ ],
+ "s-1914-08-08": [
+  "Rudolf Duala Manga Bell"
+ ],
+ "s-1916-03": [
+  "Kamerun campaign"
+ ],
+ "s-1926": [
+  "Eugène Jamot"
+ ],
+ "s-1931": [
+  "Ibrahim Njoya",
+  "Njoya of Bamum"
+ ],
+ "s-1940-08-27": [
+  "Philippe Leclerc de Hauteclocque"
+ ],
+ "s-1945-09": [
+  "Douala"
+ ],
+ "s-1948-04-10": [
+  "Union of the Peoples of Cameroon"
+ ],
+ "s-1956": [
+  "Ferdinand Oyono"
+ ],
+ "s-1958-09-13": [
+  "Ruben Um Nyobé"
+ ],
+ "s-1960-01-01": [
+  "Ahmadou Ahidjo"
+ ],
+ "s-1960-09-20": [
+  "Headquarters of the United Nations"
+ ],
+ "s-1960-11-03": [
+  "Félix-Roland Moumié"
+ ],
+ "s-1961-10-01": [
+  "Reunification Monument",
+  "John Ngu Foncha"
+ ],
+ "s-1962": [
+  "University of Yaoundé",
+  "University of Yaoundé I"
+ ],
+ "s-1971-01-15": [
+  "Ernest Ouandié"
+ ],
+ "s-1972": [
+  "Manu Dibango"
+ ],
+ "s-1972-05-20": [
+  "Flag of Cameroon"
+ ],
+ "s-1982-11-06": [
+  "Paul Biya"
+ ],
+ "s-1984-03-18": [
+  "Théophile Abega",
+  "Cameroon national football team"
+ ],
+ "s-1984-04-06": [
+  "1984 Cameroonian coup attempt"
+ ],
+ "s-1986-08-21": [
+  "Lake Nyos disaster",
+  "Lake Nyos"
+ ],
+ "s-1990-06-08": [
+  "Roger Milla"
+ ],
+ "s-1992-10-11": [
+  "John Fru Ndi",
+  "Ni John Fru Ndi"
+ ],
+ "s-1994-01-11": [
+  "Central African CFA franc",
+  "CFA franc"
+ ],
+ "s-1995-12-03": [
+  "Cameroon Airlines Flight 3701",
+  "Cameroon Airlines"
+ ],
+ "s-1998-02-14": [
+  "Yaoundé"
+ ],
+ "s-2000-09-30": [
+  "Patrick M'Boma",
+  "Samuel Eto'o"
+ ],
+ "s-2002-10-10": [
+  "Peace Palace"
+ ],
+ "s-2003-10-10": [
+  "Chad–Cameroon Petroleum Development and Pipeline Project",
+  "Kribi"
+ ],
+ "s-2004-08-23": [
+  "Françoise Mbango Etone"
+ ],
+ "s-2007-05-05": [
+  "Kenya Airways Flight 507"
+ ],
+ "s-2008-02-25": [
+  "2008 Cameroonian anti-government protests"
+ ],
+ "s-2008-08-14": [
+  "Bakassi"
+ ],
+ "s-2015-07-22": [
+  "Maroua"
+ ],
+ "s-2016-10-06": [
+  "Anglophone Crisis"
+ ],
+ "s-2016-10-21": [
+  "2016 Eséka train derailment",
+  "Camrail"
+ ],
+ "s-2017-02-05": [
+  "2017 Africa Cup of Nations final",
+  "Hugo Broos"
+ ],
+ "s-2020-10-24": [
+  "Kumba"
+ ],
+ "s-2021-03-27": [
+  "Francis Ngannou"
+ ],
+ "s-2022-01-09": [
+  "Olembe Stadium",
+  "2021 Africa Cup of Nations"
+ ],
+ "s-2022-06-21": [
+  "Glencore"
+ ],
+ "s-2024-01-22": [
+  "Malaria vaccine"
+ ],
+ "s-2024-03-14": [
+  "Achille Mbembe"
+ ],
+ "s-2025-03-18": [
+  "Nachtigal Hydroelectric Power Station",
+  "Sanaga River"
+ ],
+ "s-2025-07-11": [
+  "Mandara Mountains"
+ ],
+ "s-2025-10-26": [
+  "Issa Tchiroma"
+ ],
+ "s-2025-12-01": [
+  "Anicet Ekane"
+ ],
+ "s-2026-04-15": [
+  "Pope Leo XIV"
+ ],
+ "s-2026-08-16": [
+  "Cameroon women's national football team"
+ ],
+ "s-1972-science": [
+  "Victor Anomah Ngu"
+ ],
+ "s-1976-culture": [
+  "Jean-Pierre Dikongué Pipa"
+ ],
+ "s-1982-06": [
+  "Thomas N'Kono"
+ ],
+ "s-1984-08-15": [
+  "Lake Monoun"
+ ],
+ "s-1987": [
+  "Dja Faunal Reserve"
+ ],
+ "s-1992": [
+  "University of Buea"
+ ],
+ "s-2002-02-10": [
+  "Rigobert Song"
+ ],
+ "s-2008-08-17": [
+  "Françoise Mbango Etone"
+ ],
+ "s-2012": [
+  "Sangha Trinational"
+ ],
+ "s-2017-08-03": [
+  "Vera Songwe"
+ ],
+ "s-2019-06-13": [
+  "Pascal Siakam"
+ ],
+ "s-2021-12-11": [
+  "Samuel Eto'o"
+ ],
+ "s-2023-05-02": [
+  "Joel Embiid"
+ ],
+ "s-2024-12": [
+  "Ngondo"
+ ]
+}

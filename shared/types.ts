@@ -25,6 +25,8 @@ export interface TimelineEvent {
   match?: string[]
   match_days?: number
   hold?: string[]
+  /** Ids of imported events that say the same thing and are left out. */
+  replaces?: string[]
 }
 export interface Link { a: string, b: string, type: 'follow' | 'part' | 'background' | 'actor' | 'series' }
 export interface Dataset { generated: string, lastRun: string | null, held: number, events: TimelineEvent[], links: Link[] }

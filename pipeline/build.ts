@@ -69,10 +69,12 @@ export function build() {
 
   const candidates = [...seed.events, ...history, ...cluster(rest).map(toEvent)]
   const events: TimelineEvent[] = [], held: TimelineEvent[] = []
+  const replaced = new Set(seed.events.flatMap(e => e.replaces ?? []))
   for (const e of candidates) {
+    if (replaced.has(e.id)) continue
     if (decisions[e.id] === 'reject') continue
     if (e.hold && decisions[e.id] !== 'approve') { held.push(e); continue }
-    const { hold, match, match_days, ...pub } = e
+    const { hold, match, match_days, replaces, ...pub } = e
     events.push(photos[e.id] ? { ...pub, photo: photos[e.id] } : pub)
   }
   events.sort((a, b) => a.date.localeCompare(b.date))

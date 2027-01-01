@@ -447,6 +447,30 @@
    "origin": "seed"
   },
   {
+   "id": "s-1963",
+   "date": "1963",
+   "precision": "year",
+   "side": "positive",
+   "score": 44,
+   "category": "culture",
+   "title": {
+    "en": "Thérèse Sita-Bella directs Tam-Tam à Paris and becomes Africa's first woman filmmaker",
+    "fr": "Thérèse Sita-Bella réalise Tam-Tam à Paris et devient la première femme cinéaste d'Afrique"
+   },
+   "short": {
+    "en": "Sita-Bella's first film",
+    "fr": "Le premier film de Sita-Bella"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Thérèse_Sita-Bella",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-1971-01-15",
    "date": "1971-01-15",
    "precision": "day",
@@ -466,6 +490,30 @@
      "name": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/Ernest_Ouandi%C3%A9",
      "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1971-06-04",
+   "date": "1971-06-04",
+   "precision": "day",
+   "side": "positive",
+   "score": 54,
+   "category": "education",
+   "title": {
+    "en": "National Advanced School of Engineering (Polytechnique) founded in Yaoundé",
+    "fr": "Création de l'École nationale supérieure polytechnique de Yaoundé"
+   },
+   "short": {
+    "en": "Polytechnique Yaoundé",
+    "fr": "Polytechnique Yaoundé"
+   },
+   "sources": [
+    {
+     "name": "fr.wikipedia.org",
+     "url": "https://fr.wikipedia.org/wiki/École_nationale_supérieure_polytechnique_de_Yaoundé",
+     "lang": "fr"
     }
    ],
    "origin": "seed"
@@ -495,6 +543,33 @@
    "origin": "seed"
   },
   {
+   "id": "s-1972-science",
+   "date": "1972",
+   "precision": "year",
+   "side": "positive",
+   "score": 56,
+   "category": "science",
+   "title": {
+    "en": "Surgeon Victor Anomah Ngu receives the Lasker Award for his cancer research",
+    "fr": "Le chirurgien Victor Anomah Ngu reçoit le prix Lasker pour ses recherches sur le cancer"
+   },
+   "short": {
+    "en": "Anomah Ngu, Lasker Award",
+    "fr": "Anomah Ngu, prix Lasker"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Victor_Anomah_Ngu",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "replaces": [
+    "a-9387fb6bca"
+   ]
+  },
+  {
    "id": "s-1972-05-20",
    "date": "1972-05-20",
    "precision": "day",
@@ -521,6 +596,83 @@
     "en": "Celebrated as National Day; seen by many Anglophones as the end of federal guarantees.",
     "fr": "Célébré comme fête nationale ; vu par beaucoup d'anglophones comme la fin des garanties fédérales."
    }
+  },
+  {
+   "id": "s-1976",
+   "date": "1976",
+   "precision": "year",
+   "side": "positive",
+   "score": 52,
+   "category": "science",
+   "title": {
+    "en": "Mathematician Henri Hogbe Nlend becomes first president of the African Mathematical Union",
+    "fr": "Le mathématicien Henri Hogbe Nlend devient le premier président de l'Union mathématique africaine"
+   },
+   "short": {
+    "en": "Hogbe Nlend, mathematics",
+    "fr": "Hogbe Nlend, mathématiques"
+   },
+   "sources": [
+    {
+     "name": "mathshistory.st-andrews.ac.uk",
+     "url": "https://mathshistory.st-andrews.ac.uk/Societies/African/",
+     "lang": "en"
+    },
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/African_Mathematical_Union",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1976-culture",
+   "date": "1976",
+   "precision": "year",
+   "side": "positive",
+   "score": 46,
+   "category": "culture",
+   "title": {
+    "en": "Jean-Pierre Dikongué Pipa's film Muna Moto wins the top prize at FESPACO",
+    "fr": "Muna Moto, film de Jean-Pierre Dikongué Pipa, remporte le grand prix du FESPACO"
+   },
+   "short": {
+    "en": "Muna Moto",
+    "fr": "Muna Moto"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Muna_Moto",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1982-06",
+   "date": "1982-06",
+   "precision": "month",
+   "side": "positive",
+   "score": 60,
+   "category": "sport",
+   "title": {
+    "en": "First World Cup: Cameroon draws all three matches and goes home unbeaten",
+    "fr": "Première Coupe du monde : trois matchs nuls, le Cameroun rentre invaincu"
+   },
+   "short": {
+    "en": "First World Cup",
+    "fr": "Première Coupe du monde"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Cameroon_at_the_FIFA_World_Cup",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
   },
   {
    "id": "s-1982-11-06",
@@ -599,6 +751,30 @@
    "origin": "seed"
   },
   {
+   "id": "s-1984-08-15",
+   "date": "1984-08-15",
+   "precision": "day",
+   "side": "negative",
+   "score": 60,
+   "category": "disaster",
+   "title": {
+    "en": "Gas released by Lake Monoun kills 37 people",
+    "fr": "Le gaz libéré par le lac Monoun tue 37 personnes"
+   },
+   "short": {
+    "en": "Lake Monoun",
+    "fr": "Lac Monoun"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Lake_Monoun",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-1986-08-21",
    "date": "1986-08-21",
    "precision": "day",
@@ -617,6 +793,78 @@
     {
      "name": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1987",
+   "date": "1987",
+   "precision": "year",
+   "side": "positive",
+   "score": 48,
+   "category": "environment",
+   "title": {
+    "en": "Dja Faunal Reserve becomes a UNESCO World Heritage Site",
+    "fr": "La réserve de faune du Dja entre au patrimoine mondial de l'UNESCO"
+   },
+   "short": {
+    "en": "Dja reserve",
+    "fr": "Réserve du Dja"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Dja_Faunal_Reserve",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1988-03-27",
+   "date": "1988-03-27",
+   "precision": "day",
+   "side": "positive",
+   "score": 62,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon beats Nigeria 1-0 to win its second Africa Cup of Nations",
+    "fr": "Le Cameroun bat le Nigeria 1-0 et remporte sa deuxième Coupe d'Afrique des nations"
+   },
+   "short": {
+    "en": "Second AFCON title",
+    "fr": "Deuxième CAN"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/1988_African_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1990-05-26",
+   "date": "1990-05-26",
+   "precision": "day",
+   "side": "neutral",
+   "score": 68,
+   "category": "politics",
+   "title": {
+    "en": "The SDF opposition party is launched in Bamenda; six people are killed by security forces after the rally",
+    "fr": "Le SDF, parti d'opposition, est lancé à Bamenda ; six personnes sont tuées par les forces de l'ordre après le rassemblement"
+   },
+   "short": {
+    "en": "SDF launched",
+    "fr": "Lancement du SDF"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Social_Democratic_Front_(Cameroon)",
      "lang": "en"
     }
    ],
@@ -665,6 +913,30 @@
     {
      "name": "leap.unep.org",
      "url": "https://leap.unep.org/en/countries/cm/national-legislation/loi-ndeg-90-53-du-19-decembre-1990-portant-sur-la-liberte",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1992",
+   "date": "1992",
+   "precision": "year",
+   "side": "positive",
+   "score": 46,
+   "category": "education",
+   "title": {
+    "en": "The University of Buea becomes a full university, teaching in English",
+    "fr": "L'université de Buea devient une université à part entière, anglophone"
+   },
+   "short": {
+    "en": "University of Buea",
+    "fr": "Université de Buea"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/University_of_Buea",
      "lang": "en"
     }
    ],
@@ -798,6 +1070,30 @@
    "origin": "seed"
   },
   {
+   "id": "s-2000-02-13",
+   "date": "2000-02-13",
+   "precision": "day",
+   "side": "positive",
+   "score": 62,
+   "category": "sport",
+   "title": {
+    "en": "Third Africa Cup of Nations title, won on penalties against Nigeria",
+    "fr": "Troisième Coupe d'Afrique des nations, gagnée aux tirs au but contre le Nigeria"
+   },
+   "short": {
+    "en": "Third AFCON title",
+    "fr": "Troisième CAN"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2000_African_Cup_of_Nations",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2000-09-30",
    "date": "2000-09-30",
    "precision": "day",
@@ -822,6 +1118,30 @@
    "origin": "seed"
   },
   {
+   "id": "s-2002-02-10",
+   "date": "2002-02-10",
+   "precision": "day",
+   "side": "positive",
+   "score": 62,
+   "category": "sport",
+   "title": {
+    "en": "Fourth Africa Cup of Nations title, won on penalties against Senegal",
+    "fr": "Quatrième Coupe d'Afrique des nations, gagnée aux tirs au but contre le Sénégal"
+   },
+   "short": {
+    "en": "Fourth AFCON title",
+    "fr": "Quatrième CAN"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2002_African_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2002-10-10",
    "date": "2002-10-10",
    "precision": "day",
@@ -840,6 +1160,30 @@
     {
      "name": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/Bakassi",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2003-06-26",
+   "date": "2003-06-26",
+   "precision": "day",
+   "side": "negative",
+   "score": 64,
+   "category": "sport",
+   "title": {
+    "en": "Marc-Vivien Foé collapses and dies while playing for Cameroon",
+    "fr": "Marc-Vivien Foé s'effondre et meurt en jouant pour le Cameroun"
+   },
+   "short": {
+    "en": "Marc-Vivien Foé",
+    "fr": "Marc-Vivien Foé"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Marc-Vivien_Foé",
      "lang": "en"
     }
    ],
@@ -997,6 +1341,78 @@
    "origin": "seed"
   },
   {
+   "id": "s-2008-08-17",
+   "date": "2008-08-17",
+   "precision": "day",
+   "side": "positive",
+   "score": 58,
+   "category": "sport",
+   "title": {
+    "en": "Françoise Mbango wins a second Olympic triple jump title with a Games record of 15.39 m",
+    "fr": "Françoise Mbango remporte un deuxième titre olympique au triple saut, avec un record des Jeux à 15,39 m"
+   },
+   "short": {
+    "en": "Mbango's second gold",
+    "fr": "Le deuxième or de Mbango"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Françoise_Mbango_Etone",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2012",
+   "date": "2012",
+   "precision": "year",
+   "side": "positive",
+   "score": 46,
+   "category": "environment",
+   "title": {
+    "en": "The Sangha forest, shared with two neighbours, becomes a UNESCO World Heritage Site",
+    "fr": "La forêt de la Sangha, partagée avec deux pays voisins, entre au patrimoine mondial de l'UNESCO"
+   },
+   "short": {
+    "en": "Sangha forest",
+    "fr": "Forêt de la Sangha"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Sangha_Trinational",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2013",
+   "date": "2013",
+   "precision": "year",
+   "side": "positive",
+   "score": 48,
+   "category": "science",
+   "title": {
+    "en": "The African Institute for Mathematical Sciences opens in Cameroon",
+    "fr": "L'Institut africain des sciences mathématiques (AIMS) ouvre au Cameroun"
+   },
+   "short": {
+    "en": "AIMS Cameroon",
+    "fr": "AIMS Cameroun"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/African_Institute_for_Mathematical_Sciences",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2015-07-22",
    "date": "2015-07-22",
    "precision": "day",
@@ -1022,6 +1438,88 @@
    "note": {
     "en": "Toll differs between sources"
    }
+  },
+  {
+   "id": "s-2016",
+   "date": "2016",
+   "precision": "year",
+   "side": "positive",
+   "score": 54,
+   "category": "education",
+   "title": {
+    "en": "The Saint Jean engineering school (Saint Jean Ingénieur) is created in Yaoundé",
+    "fr": "Création de Saint Jean Ingénieur à Yaoundé"
+   },
+   "short": {
+    "en": "Saint Jean Ingénieur",
+    "fr": "Saint Jean Ingénieur"
+   },
+   "sources": [
+    {
+     "name": "cameroon-tribune.cm",
+     "url": "https://www.cameroon-tribune.cm/article.html/82629/fr.html/institut-universitaire-saint-jean-du-cameroun-20-ans-de-reve-devenu-realite",
+     "lang": "fr"
+    },
+    {
+     "name": "237online.com",
+     "url": "https://www.237online.com/cameroun-linstitut-saint-jean-inaugure-un-nouveau-campus/",
+     "lang": "fr"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2016-04-14",
+   "date": "2016-04-14",
+   "precision": "day",
+   "side": "positive",
+   "score": 50,
+   "category": "technology",
+   "title": {
+    "en": "Yaoundé studio Kiro'o Games releases the video game Aurion",
+    "fr": "Le studio Kiro'o Games, de Yaoundé, sort le jeu vidéo Aurion"
+   },
+   "short": {
+    "en": "Kiro'o Games' Aurion",
+    "fr": "Aurion, de Kiro'o Games"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Aurion:_Legacy_of_the_Kori-Odan",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2016-05-26",
+   "date": "2016-05-26",
+   "precision": "day",
+   "side": "positive",
+   "score": 64,
+   "category": "science",
+   "title": {
+    "en": "Arthur Zang wins the Africa Prize for Engineering Innovation with the Cardiopad, a heart-monitoring tablet",
+    "fr": "Arthur Zang remporte l'Africa Prize for Engineering Innovation avec le Cardiopad, tablette d'examen cardiaque"
+   },
+   "short": {
+    "en": "Arthur Zang's Cardiopad",
+    "fr": "Le Cardiopad d'Arthur Zang"
+   },
+   "sources": [
+    {
+     "name": "africanews.com",
+     "url": "https://www.africanews.com/2016/05/27/cameroon-s-cardiopad-inventor-wins-prestigious-african-award",
+     "lang": "en"
+    },
+    {
+     "name": "fr.wikipedia.org",
+     "url": "https://fr.wikipedia.org/wiki/Arthur_Zang",
+     "lang": "fr"
+    }
+   ],
+   "origin": "seed"
   },
   {
    "id": "s-2016-10-06",
@@ -1072,6 +1570,64 @@
    "origin": "seed"
   },
   {
+   "id": "s-2017-01",
+   "date": "2017-01",
+   "precision": "month",
+   "side": "negative",
+   "score": 68,
+   "category": "politics",
+   "title": {
+    "en": "Internet access is cut in the English-speaking regions",
+    "fr": "Internet est coupé dans les régions anglophones"
+   },
+   "short": {
+    "en": "Internet shutdown",
+    "fr": "Coupure d'internet"
+   },
+   "sources": [
+    {
+     "name": "qz.com",
+     "url": "https://qz.com/africa/909614/a-cameroonian-17-year-old-won-the-google-code-in-after-the-internet-was-shut-down-in-his-hometown-of-bamenda",
+     "lang": "en"
+    },
+    {
+     "name": "voanews.com",
+     "url": "https://voanews.com/a/cameroonian-wins-google-global-youth-coding-challenge/3725764.html",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2017-01-30",
+   "date": "2017-01-30",
+   "precision": "day",
+   "side": "positive",
+   "score": 54,
+   "category": "technology",
+   "title": {
+    "en": "Nji Collins Gbah, 17, from Bamenda, is the first African to win Google Code-in",
+    "fr": "Nji Collins Gbah, 17 ans, de Bamenda, est le premier Africain lauréat du Google Code-in"
+   },
+   "short": {
+    "en": "Nji Collins Gbah",
+    "fr": "Nji Collins Gbah"
+   },
+   "sources": [
+    {
+     "name": "qz.com",
+     "url": "https://qz.com/africa/909614/a-cameroonian-17-year-old-won-the-google-code-in-after-the-internet-was-shut-down-in-his-hometown-of-bamenda",
+     "lang": "en"
+    },
+    {
+     "name": "voanews.com",
+     "url": "https://voanews.com/a/cameroonian-wins-google-global-youth-coding-challenge/3725764.html",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2017-02-05",
    "date": "2017-02-05",
    "precision": "day",
@@ -1090,6 +1646,112 @@
     {
      "name": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2017-08-03",
+   "date": "2017-08-03",
+   "precision": "day",
+   "side": "positive",
+   "score": 52,
+   "category": "economy",
+   "title": {
+    "en": "Vera Songwe takes office as the first woman to head the UN Economic Commission for Africa",
+    "fr": "Vera Songwe prend ses fonctions, première femme à la tête de la Commission économique de l'ONU pour l'Afrique"
+   },
+   "short": {
+    "en": "Vera Songwe at the UN",
+    "fr": "Vera Songwe à l'ONU"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Vera_Songwe",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2018-02",
+   "date": "2018-02",
+   "precision": "month",
+   "side": "positive",
+   "score": 50,
+   "category": "technology",
+   "title": {
+    "en": "William Elong's company presents the first drone made in Cameroon",
+    "fr": "L'entreprise de William Elong présente le premier drone fabriqué au Cameroun"
+   },
+   "short": {
+    "en": "First Cameroonian drone",
+    "fr": "Premier drone camerounais"
+   },
+   "sources": [
+    {
+     "name": "phys.org",
+     "url": "https://phys.org/news/2018-03-cameroon-startup-drones-global.html",
+     "lang": "en"
+    },
+    {
+     "name": "africarenewal.un.org",
+     "url": "https://africarenewal.un.org/en/magazine/william-elong-ict-innovator",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2019-03-08",
+   "date": "2019-03-08",
+   "precision": "day",
+   "side": "positive",
+   "score": 52,
+   "category": "society",
+   "title": {
+    "en": "Aïssa Doumara receives the first Simone Veil Prize for her work against violence towards women",
+    "fr": "Aïssa Doumara reçoit le premier prix Simone-Veil pour son combat contre les violences faites aux femmes"
+   },
+   "short": {
+    "en": "Aïssa Doumara",
+    "fr": "Aïssa Doumara"
+   },
+   "sources": [
+    {
+     "name": "fr.wikipedia.org",
+     "url": "https://fr.wikipedia.org/wiki/Aissa_Doumara_Ngatansou",
+     "lang": "fr"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2019-06-13",
+   "date": "2019-06-13",
+   "precision": "day",
+   "side": "positive",
+   "score": 54,
+   "category": "sport",
+   "title": {
+    "en": "Pascal Siakam wins the NBA championship with the Toronto Raptors",
+    "fr": "Pascal Siakam remporte le titre NBA avec les Toronto Raptors"
+   },
+   "short": {
+    "en": "Siakam, NBA champion",
+    "fr": "Siakam champion NBA"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Pascal_Siakam",
+     "lang": "en"
+    },
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2019_NBA_Finals",
      "lang": "en"
     }
    ],
@@ -1144,6 +1806,59 @@
    "origin": "seed"
   },
   {
+   "id": "s-2020-12",
+   "date": "2020-12",
+   "precision": "month",
+   "side": "positive",
+   "score": 62,
+   "category": "science",
+   "title": {
+    "en": "Mathematician Abdon Atangana is the first winner of the TWAS-Hamdan Award",
+    "fr": "Le mathématicien Abdon Atangana est le premier lauréat du prix TWAS-Hamdan"
+   },
+   "short": {
+    "en": "Abdon Atangana",
+    "fr": "Abdon Atangana"
+   },
+   "sources": [
+    {
+     "name": "twas.org",
+     "url": "https://www.twas.org/article/abdon-atangana-wins-twas-hamdan-award",
+     "lang": "en"
+    },
+    {
+     "name": "fr.wikipedia.org",
+     "url": "https://fr.wikipedia.org/wiki/Abdon_Atangana",
+     "lang": "fr"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2020-12-04",
+   "date": "2020-12-04",
+   "precision": "day",
+   "side": "positive",
+   "score": 46,
+   "category": "education",
+   "title": {
+    "en": "Institut Saint Jean opens its Eyang campus",
+    "fr": "L'Institut Saint Jean inaugure son campus d'Eyang"
+   },
+   "short": {
+    "en": "Saint Jean, Eyang campus",
+    "fr": "Saint Jean, campus d'Eyang"
+   },
+   "sources": [
+    {
+     "name": "237online.com",
+     "url": "https://www.237online.com/cameroun-linstitut-saint-jean-inaugure-un-nouveau-campus/",
+     "lang": "fr"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2021-03-27",
    "date": "2021-03-27",
    "precision": "day",
@@ -1162,6 +1877,54 @@
     {
      "name": "en.wikipedia.org",
      "url": "https://en.wikipedia.org/wiki/Francis_Ngannou",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2021-11",
+   "date": "2021-11",
+   "precision": "month",
+   "side": "positive",
+   "score": 50,
+   "category": "science",
+   "title": {
+    "en": "Abdon Atangana is elected a fellow of The World Academy of Sciences",
+    "fr": "Abdon Atangana est élu membre de l'Académie mondiale des sciences (TWAS)"
+   },
+   "short": {
+    "en": "Atangana, World Academy",
+    "fr": "Atangana à la TWAS"
+   },
+   "sources": [
+    {
+     "name": "ufs.ac.za",
+     "url": "https://www.ufs.ac.za/templates/news-archive/campus-news/2021/november/prof-abdon-atangana-elected-to-prestigious-twas-fellowship",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2021-12-11",
+   "date": "2021-12-11",
+   "precision": "day",
+   "side": "neutral",
+   "score": 56,
+   "category": "sport",
+   "title": {
+    "en": "Samuel Eto'o is elected president of the Cameroonian football federation",
+    "fr": "Samuel Eto'o est élu président de la Fédération camerounaise de football"
+   },
+   "short": {
+    "en": "Eto'o heads Fecafoot",
+    "fr": "Eto'o à la tête de la Fecafoot"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Samuel_Eto'o",
      "lang": "en"
     }
    ],
@@ -1264,6 +2027,54 @@
    "origin": "seed"
   },
   {
+   "id": "s-2023-05-02",
+   "date": "2023-05-02",
+   "precision": "day",
+   "side": "positive",
+   "score": 60,
+   "category": "sport",
+   "title": {
+    "en": "Joel Embiid, born in Yaoundé, is named NBA Most Valuable Player",
+    "fr": "Joel Embiid, né à Yaoundé, est élu meilleur joueur de la saison NBA"
+   },
+   "short": {
+    "en": "Joel Embiid, NBA MVP",
+    "fr": "Joel Embiid, MVP NBA"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Joel_Embiid",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2023-12",
+   "date": "2023-12",
+   "precision": "month",
+   "side": "positive",
+   "score": 56,
+   "category": "culture",
+   "title": {
+    "en": "The Nguon of the Bamoun people joins UNESCO's intangible heritage list",
+    "fr": "Le Nguon du peuple bamoun entre au patrimoine immatériel de l'UNESCO"
+   },
+   "short": {
+    "en": "Nguon at UNESCO",
+    "fr": "Le Nguon à l'UNESCO"
+   },
+   "sources": [
+    {
+     "name": "ich.unesco.org",
+     "url": "https://ich.unesco.org/en/RL/01955",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
    "id": "s-2024-01-22",
    "date": "2024-01-22",
    "precision": "day",
@@ -1309,6 +2120,30 @@
     {
      "name": "eurekalert.org",
      "url": "https://www.eurekalert.org/news-releases/1037646",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2024-12",
+   "date": "2024-12",
+   "precision": "month",
+   "side": "positive",
+   "score": 56,
+   "category": "culture",
+   "title": {
+    "en": "The Ngondo of the Sawa people joins UNESCO's intangible heritage list",
+    "fr": "Le Ngondo du peuple sawa entre au patrimoine immatériel de l'UNESCO"
+   },
+   "short": {
+    "en": "Ngondo at UNESCO",
+    "fr": "Le Ngondo à l'UNESCO"
+   },
+   "sources": [
+    {
+     "name": "ich.unesco.org",
+     "url": "https://ich.unesco.org/en/RL/ngondo-02140",
      "lang": "en"
     }
    ],
@@ -1595,6 +2430,81 @@
    "a": "s-1960-01-01",
    "b": "s-1960-09-20",
    "type": "follow"
+  },
+  {
+   "a": "s-1984-08-15",
+   "b": "s-1986-08-21",
+   "type": "series"
+  },
+  {
+   "a": "s-1984-03-18",
+   "b": "s-1988-03-27",
+   "type": "series"
+  },
+  {
+   "a": "s-1988-03-27",
+   "b": "s-2000-02-13",
+   "type": "series"
+  },
+  {
+   "a": "s-2000-02-13",
+   "b": "s-2002-02-10",
+   "type": "series"
+  },
+  {
+   "a": "s-2002-02-10",
+   "b": "s-2017-02-05",
+   "type": "series"
+  },
+  {
+   "a": "s-1982-06",
+   "b": "s-1990-06-08",
+   "type": "series"
+  },
+  {
+   "a": "s-2004-08-23",
+   "b": "s-2008-08-17",
+   "type": "actor"
+  },
+  {
+   "a": "s-2016",
+   "b": "s-2020-12-04",
+   "type": "follow"
+  },
+  {
+   "a": "s-2020-12",
+   "b": "s-2021-11",
+   "type": "actor"
+  },
+  {
+   "a": "s-2016-10-06",
+   "b": "s-2017-01",
+   "type": "part"
+  },
+  {
+   "a": "s-2017-01",
+   "b": "s-2017-01-30",
+   "type": "background"
+  },
+  {
+   "a": "s-1990-05-26",
+   "b": "s-1990-12-19",
+   "type": "background"
+  },
+  {
+   "a": "s-1990-05-26",
+   "b": "s-1992-10-11",
+   "type": "actor"
+  },
+  {
+   "a": "s-1971-06-04",
+   "b": "s-2016-05-26",
+   "type": "background"
+  },
+  {
+   "a": "s-2023-12",
+   "b": "s-2024-12",
+   "type": "series"
   }
  ]
 }

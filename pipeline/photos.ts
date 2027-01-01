@@ -40,7 +40,7 @@ const files = [...new Set([...want].filter(([id]) => !skip.has(id)).map(([, f]) 
 console.log(`${want.size} events can have a photo, ${files.length} distinct files`)
 mkdirSync(DIR, { recursive: true })
 const info = new Map<string, Photo>()
-let throttled = false, missing = 0
+let refused = 0, missing = 0 // three refusals in a run: Wikimedia wants us to stop
 for (const c of chunks(files, 40)) {
   const { query } = await api('commons.wikimedia.org', { action: 'query', prop: 'imageinfo', iiprop: 'url|extmetadata|mime', iiurlwidth: '960', titles: c.map(f => `File:${f}`).join('|') })
   for (const p of query.pages) {
@@ -49,7 +49,7 @@ for (const c of chunks(files, 40)) {
     const name = p.title.replace(/^File:/, ''), key = hid('', name)
     try {
       if (!existsSync(join(DIR, `${key}.webp`))) {
-        if (throttled) { missing++; continue }
+        if (refused >= 3) { missing++; continue }
         const buf = Buffer.from(await ofetch(i.thumburl, { responseType: 'arrayBuffer', headers, retry: 0 }))
         await sharp(buf).resize(900, 900, { fit: 'inside', withoutEnlargement: true }).webp({ quality: 76 }).toFile(join(DIR, `${key}.webp`))
         await Bun.sleep(1200)
@@ -60,7 +60,7 @@ for (const c of chunks(files, 40)) {
       info.set(name, { key, by: clean(m.Artist?.value, 80) || 'Wikimedia Commons', licence: m.LicenseShortName.value, url: i.descriptionurl })
     } catch (e) {
       missing++
-      if (e instanceof FetchError && e.statusCode === 429) throttled = true // asked to slow down: stop here, resume on the next run
+      if (e instanceof FetchError && e.statusCode === 429) refused++ // asked to slow down: stop here, resume on the next run
       console.log('failed', name, e instanceof FetchError ? e.statusCode : String(e).slice(0, 100))
     }
   }
