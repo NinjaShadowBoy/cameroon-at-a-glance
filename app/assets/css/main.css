@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme { --font-sans: "Archivo", "Helvetica Neue", Arial, sans-serif; }
+:root { color-scheme: dark; --ui-radius: 0.5rem; }
+.dark { --ui-bg: #0b0e1c; --ui-bg-elevated: #161a2e; --ui-border: #252b45; }
+body { background: #03040a; overscroll-behavior: none; }

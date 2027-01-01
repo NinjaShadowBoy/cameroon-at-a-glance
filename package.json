@@ -1,0 +1,46 @@
+{
+  "name": "kamer-timeline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --bun nuxt dev",
+    "generate": "bun --bun nuxt generate",
+    "preview": "bun serve.ts",
+    "typecheck": "nuxt typecheck",
+    "collect": "bun pipeline/collect.ts && bun pipeline/build.ts",
+    "backfill": "bun pipeline/backfill.ts && bun pipeline/build.ts",
+    "photos": "bun pipeline/photos.ts && bun pipeline/build.ts",
+    "review": "bun pipeline/review.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.171",
+    "@nuxt/ui": "4.13.3",
+    "@nuxtjs/i18n": "10.8.0",
+    "@vueuse/core": "^15.1.0",
+    "@vueuse/nuxt": "^15.1.0",
+    "d3-scale": "4.0.3",
+    "fast-xml-parser": "^5.12.2",
+    "feedsmith": "3.1.0",
+    "gsap": "3.15.1",
+    "he": "1.2.0",
+    "nuxt": "4.7.1",
+    "ofetch": "^1.5.1",
+    "papaparse": "^5.7.2",
+    "robots-parser": "3.1.3",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.5",
+    "three": "0.188.0",
+    "wtf_wikipedia": "^10.4.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/d3-scale": "^4.0.9",
+    "@types/he": "^1.2.3",
+    "@types/papaparse": "^5.5.3",
+    "@types/three": "^0.188.0",
+    "typescript": "5",
+    "vue-tsc": "^3.4.5"
+  }
+}

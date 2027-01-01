@@ -1,0 +1,1600 @@
+{
+ "events": [
+  {
+   "id": "s-1884-07-14",
+   "date": "1884-07-14",
+   "precision": "day",
+   "side": "neutral",
+   "score": 90,
+   "category": "colonial",
+   "title": {
+    "en": "German flag raised at Douala: start of the German protectorate of Kamerun",
+    "fr": "Le drapeau allemand est hissé à Douala : début du protectorat du Kamerun"
+   },
+   "short": {
+    "en": "German protectorate",
+    "fr": "Protectorat allemand"
+   },
+   "sources": [
+    {
+     "name": "germanhistorydocs.org",
+     "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/hoisting-the-german-flag-in-cameroon-1884",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "Start of colonial rule, and also of Cameroon as a territory.",
+    "fr": "Début de la domination coloniale, mais aussi du Cameroun comme territoire."
+   }
+  },
+  {
+   "id": "s-1893-12",
+   "date": "1893-12",
+   "precision": "month",
+   "side": "negative",
+   "score": 42,
+   "category": "colonial",
+   "title": {
+    "en": "Mutiny of Dahomeyan police soldiers in Douala after abuse by German officials",
+    "fr": "Mutinerie des soldats de police dahoméens à Douala après des sévices d'officiels allemands"
+   },
+   "short": {
+    "en": "Dahomeyan mutiny",
+    "fr": "Mutinerie des Dahoméens"
+   },
+   "sources": [
+    {
+     "name": "germanhistorydocs.org",
+     "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/native-policemen-in-cameroon-1891",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1896",
+   "date": "1896",
+   "precision": "year",
+   "side": "positive",
+   "score": 48,
+   "category": "culture",
+   "title": {
+    "en": "King Njoya's court begins developing the Bamum script in Foumban",
+    "fr": "La cour du roi Njoya commence à élaborer l'écriture bamoun à Foumban"
+   },
+   "short": {
+    "en": "Bamum script",
+    "fr": "Écriture bamoun"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Bamum_script",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1914-08-08",
+   "date": "1914-08-08",
+   "precision": "day",
+   "side": "negative",
+   "score": 75,
+   "category": "colonial",
+   "title": {
+    "en": "Germans hang Duala king Rudolf Duala Manga Bell and Adolf Ngoso Din",
+    "fr": "Les Allemands pendent le roi duala Rudolf Duala Manga Bell et Adolf Ngoso Din"
+   },
+   "short": {
+    "en": "Duala Manga Bell hanged",
+    "fr": "Pendaison de Duala Manga Bell"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Rudolf_Duala_Manga_Bell",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1916-03",
+   "date": "1916-03",
+   "precision": "month",
+   "side": "negative",
+   "score": 70,
+   "category": "war",
+   "title": {
+    "en": "First World War Kamerun campaign ends; colony passes to France and Britain",
+    "fr": "Fin de la campagne du Kamerun (Première Guerre mondiale) ; la colonie passe à la France et au Royaume-Uni"
+   },
+   "short": {
+    "en": "End of German Kamerun",
+    "fr": "Fin du Kamerun allemand"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Kamerun_campaign",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1926",
+   "date": "1926",
+   "precision": "year",
+   "side": "positive",
+   "score": 45,
+   "category": "health",
+   "title": {
+    "en": "Eugène Jamot put in charge of the sleeping sickness mission in Cameroon",
+    "fr": "Eugène Jamot prend la tête de la mission contre la maladie du sommeil au Cameroun"
+   },
+   "short": {
+    "en": "Jamot vs sleeping sickness",
+    "fr": "Jamot, maladie du sommeil"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jamot",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "A secondary source gives 8 April 1926; not confirmed in an opened page"
+   }
+  },
+  {
+   "id": "s-1931",
+   "date": "1931",
+   "precision": "year",
+   "side": "negative",
+   "score": 45,
+   "category": "colonial",
+   "title": {
+    "en": "Bamum king Njoya sent into exile in Yaoundé by the French administration",
+    "fr": "Le roi bamoun Njoya est exilé à Yaoundé par l'administration française"
+   },
+   "short": {
+    "en": "Njoya exiled",
+    "fr": "Exil de Njoya"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Ibrahim_Njoya",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1940-08-27",
+   "date": "1940-08-27",
+   "precision": "day",
+   "side": "neutral",
+   "score": 48,
+   "category": "war",
+   "title": {
+    "en": "French Cameroon rallies to Free France",
+    "fr": "Le Cameroun français se rallie à la France libre"
+   },
+   "short": {
+    "en": "Rally to Free France",
+    "fr": "Ralliement à la France libre"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Gabon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "A wartime change of allegiance inside a colony; readings differ.",
+    "fr": "Un changement d'allégeance en temps de guerre, dans une colonie ; les lectures divergent."
+   }
+  },
+  {
+   "id": "s-1945-09",
+   "date": "1945-09",
+   "precision": "month",
+   "side": "negative",
+   "score": 62,
+   "category": "social",
+   "title": {
+    "en": "Douala strike turns into deadly riots",
+    "fr": "Une grève à Douala tourne à l'émeute meurtrière"
+   },
+   "short": {
+    "en": "Douala riots",
+    "fr": "Émeutes de Douala"
+   },
+   "sources": [
+    {
+     "name": "cambridge.org",
+     "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/settlers-strikers-and-sanstravail-the-douala-riots-of-september-1945/246374BA1775072BDE5B30906A7B21CF",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Death toll disputed"
+   }
+  },
+  {
+   "id": "s-1948-04-10",
+   "date": "1948-04-10",
+   "precision": "day",
+   "side": "positive",
+   "score": 68,
+   "category": "politics",
+   "title": {
+    "en": "Union of the Peoples of Cameroon (UPC) founded in Douala",
+    "fr": "L'Union des populations du Cameroun (UPC) est fondée à Douala"
+   },
+   "short": {
+    "en": "UPC founded",
+    "fr": "Naissance de l'UPC"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Union_of_the_Peoples_of_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1955-07-13",
+   "date": "1955-07-13",
+   "precision": "day",
+   "side": "negative",
+   "score": 70,
+   "category": "politics",
+   "title": {
+    "en": "France bans the UPC",
+    "fr": "La France interdit l'UPC"
+   },
+   "short": {
+    "en": "UPC banned",
+    "fr": "Interdiction de l'UPC"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Union_of_the_Peoples_of_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1956",
+   "date": "1956",
+   "precision": "year",
+   "side": "positive",
+   "score": 42,
+   "category": "culture",
+   "title": {
+    "en": "Ferdinand Oyono publishes Une vie de boy",
+    "fr": "Ferdinand Oyono publie Une vie de boy"
+   },
+   "short": {
+    "en": "Une vie de boy",
+    "fr": "Une vie de boy"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Ferdinand_Oyono",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1958-09-13",
+   "date": "1958-09-13",
+   "precision": "day",
+   "side": "negative",
+   "score": 82,
+   "category": "politics",
+   "title": {
+    "en": "Independence leader Ruben Um Nyobé killed by the French army",
+    "fr": "Le leader indépendantiste Ruben Um Nyobé est tué par l'armée française"
+   },
+   "short": {
+    "en": "Um Nyobé killed",
+    "fr": "Um Nyobé tué"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Ruben_Um_Nyob%C3%A9",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1960-01-01",
+   "date": "1960-01-01",
+   "precision": "day",
+   "side": "positive",
+   "score": 100,
+   "category": "politics",
+   "title": {
+    "en": "French Cameroon becomes independent",
+    "fr": "Le Cameroun français devient indépendant"
+   },
+   "short": {
+    "en": "Independence",
+    "fr": "Indépendance"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/History_of_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1960-09-20",
+   "date": "1960-09-20",
+   "precision": "day",
+   "side": "positive",
+   "score": 60,
+   "category": "diplomacy",
+   "title": {
+    "en": "Cameroon admitted to the United Nations",
+    "fr": "Le Cameroun est admis aux Nations unies"
+   },
+   "short": {
+    "en": "Joins the UN",
+    "fr": "Entrée à l'ONU"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1960-11-03",
+   "date": "1960-11-03",
+   "precision": "day",
+   "side": "negative",
+   "score": 68,
+   "category": "politics",
+   "title": {
+    "en": "UPC leader Félix Moumié assassinated with thallium in Geneva",
+    "fr": "Le leader de l'UPC Félix Moumié est assassiné au thallium à Genève"
+   },
+   "short": {
+    "en": "Moumié assassinated",
+    "fr": "Assassinat de Moumié"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/F%C3%A9lix-Roland_Moumi%C3%A9",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1961-10-01",
+   "date": "1961-10-01",
+   "precision": "day",
+   "side": "positive",
+   "score": 95,
+   "category": "politics",
+   "title": {
+    "en": "Southern Cameroons and the Republic of Cameroon reunite as a federation",
+    "fr": "Le Southern Cameroons et la République du Cameroun se réunissent en une fédération"
+   },
+   "short": {
+    "en": "Reunification",
+    "fr": "Réunification"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Southern_Cameroons",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1962",
+   "date": "1962",
+   "precision": "year",
+   "side": "positive",
+   "score": 55,
+   "category": "education",
+   "title": {
+    "en": "Federal University of Yaoundé opens",
+    "fr": "Ouverture de l'Université fédérale de Yaoundé"
+   },
+   "short": {
+    "en": "University of Yaoundé",
+    "fr": "Université de Yaoundé"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/University_of_Yaound%C3%A9",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1971-01-15",
+   "date": "1971-01-15",
+   "precision": "day",
+   "side": "negative",
+   "score": 70,
+   "category": "politics",
+   "title": {
+    "en": "UPC leader Ernest Ouandié publicly executed in Bafoussam",
+    "fr": "Le leader de l'UPC Ernest Ouandié est exécuté en public à Bafoussam"
+   },
+   "short": {
+    "en": "Ouandié executed",
+    "fr": "Exécution d'Ouandié"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Ernest_Ouandi%C3%A9",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1972",
+   "date": "1972",
+   "precision": "year",
+   "side": "positive",
+   "score": 52,
+   "category": "culture",
+   "title": {
+    "en": "Manu Dibango releases Soul Makossa",
+    "fr": "Manu Dibango sort Soul Makossa"
+   },
+   "short": {
+    "en": "Soul Makossa",
+    "fr": "Soul Makossa"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Soul_Makossa",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1972-05-20",
+   "date": "1972-05-20",
+   "precision": "day",
+   "side": "neutral",
+   "score": 80,
+   "category": "politics",
+   "title": {
+    "en": "Referendum replaces the federation with a unitary state (now National Day)",
+    "fr": "Un référendum remplace la fédération par un État unitaire (aujourd'hui fête nationale)"
+   },
+   "short": {
+    "en": "Unitary state",
+    "fr": "État unitaire"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/1972_Cameroonian_constitutional_referendum",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "Celebrated as National Day; seen by many Anglophones as the end of federal guarantees.",
+    "fr": "Célébré comme fête nationale ; vu par beaucoup d'anglophones comme la fin des garanties fédérales."
+   }
+  },
+  {
+   "id": "s-1982-11-06",
+   "date": "1982-11-06",
+   "precision": "day",
+   "side": "neutral",
+   "score": 78,
+   "category": "politics",
+   "title": {
+    "en": "Peaceful handover: Paul Biya succeeds Ahmadou Ahidjo as president",
+    "fr": "Passation pacifique : Paul Biya succède à Ahmadou Ahidjo à la présidence"
+   },
+   "short": {
+    "en": "Biya succeeds Ahidjo",
+    "fr": "Biya succède à Ahidjo"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Paul_Biya",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "A peaceful handover then; judged very differently since.",
+    "fr": "Une transition pacifique à l'époque ; jugée très diversement depuis."
+   }
+  },
+  {
+   "id": "s-1984-03-18",
+   "date": "1984-03-18",
+   "precision": "day",
+   "side": "positive",
+   "score": 65,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon wins its first Africa Cup of Nations",
+    "fr": "Le Cameroun remporte sa première Coupe d'Afrique des nations"
+   },
+   "short": {
+    "en": "First AFCON title",
+    "fr": "Première CAN"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/1984_African_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1984-04-06",
+   "date": "1984-04-06",
+   "precision": "day",
+   "side": "negative",
+   "score": 80,
+   "category": "politics",
+   "title": {
+    "en": "Failed coup attempt by the Republican Guard",
+    "fr": "Tentative de coup d'État manquée de la Garde républicaine"
+   },
+   "short": {
+    "en": "Failed coup",
+    "fr": "Putsch manqué"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/History_of_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1986-08-21",
+   "date": "1986-08-21",
+   "precision": "day",
+   "side": "negative",
+   "score": 97,
+   "category": "disaster",
+   "title": {
+    "en": "Lake Nyos gas eruption kills 1,746 people",
+    "fr": "L'éruption de gaz du lac Nyos tue 1 746 personnes"
+   },
+   "short": {
+    "en": "Lake Nyos",
+    "fr": "Lac Nyos"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1990-06-08",
+   "date": "1990-06-08",
+   "precision": "day",
+   "side": "positive",
+   "score": 82,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon beats holders Argentina, on its way to Africa's first World Cup quarter-final",
+    "fr": "Le Cameroun bat l'Argentine, tenante du titre, en route vers le premier quart de finale africain en Coupe du monde"
+   },
+   "short": {
+    "en": "Italia 90",
+    "fr": "Italie 90"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1990-12-19",
+   "date": "1990-12-19",
+   "precision": "day",
+   "side": "positive",
+   "score": 78,
+   "category": "politics",
+   "title": {
+    "en": "Laws on political parties and freedom of association restore multiparty politics",
+    "fr": "Les lois sur les partis politiques et la liberté d'association rétablissent le multipartisme"
+   },
+   "short": {
+    "en": "Multiparty laws",
+    "fr": "Lois sur le multipartisme"
+   },
+   "sources": [
+    {
+     "name": "leap.unep.org",
+     "url": "https://leap.unep.org/en/countries/cm/national-legislation/loi-ndeg-90-53-du-19-decembre-1990-portant-sur-la-liberte",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1992-10-11",
+   "date": "1992-10-11",
+   "precision": "day",
+   "side": "neutral",
+   "score": 70,
+   "category": "politics",
+   "title": {
+    "en": "First multiparty presidential election, won by Biya amid fraud accusations",
+    "fr": "Première présidentielle multipartite, remportée par Biya sur fond d'accusations de fraude"
+   },
+   "short": {
+    "en": "1992 election",
+    "fr": "Élection de 1992"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/1992_Cameroonian_presidential_election",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "First multiparty presidential vote, but with fraud accusations.",
+    "fr": "Première présidentielle multipartite, mais avec des accusations de fraude."
+   }
+  },
+  {
+   "id": "s-1994-01-11",
+   "date": "1994-01-11",
+   "precision": "day",
+   "side": "negative",
+   "score": 70,
+   "category": "economy",
+   "title": {
+    "en": "CFA franc devalued by half",
+    "fr": "Le franc CFA est dévalué de moitié"
+   },
+   "short": {
+    "en": "CFA devaluation",
+    "fr": "Dévaluation du CFA"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/CFA_franc",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Some sources say 12 January"
+   }
+  },
+  {
+   "id": "s-1995-12-03",
+   "date": "1995-12-03",
+   "precision": "day",
+   "side": "negative",
+   "score": 52,
+   "category": "disaster",
+   "title": {
+    "en": "Cameroon Airlines Flight 3701 crashes near Douala",
+    "fr": "Le vol 3701 de Cameroon Airlines s'écrase près de Douala"
+   },
+   "short": {
+    "en": "Flight 3701",
+    "fr": "Vol 3701"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Cameroon_Airlines_Flight_3701",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1998-02-14",
+   "date": "1998-02-14",
+   "precision": "day",
+   "side": "negative",
+   "score": 68,
+   "category": "disaster",
+   "title": {
+    "en": "Yaoundé fuel train explosion kills at least 200",
+    "fr": "L'explosion d'un train de carburant à Yaoundé fait au moins 200 morts"
+   },
+   "short": {
+    "en": "Yaoundé fuel explosion",
+    "fr": "Explosion de Yaoundé"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Yaound%C3%A9_train_explosion",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-1998-09-22",
+   "date": "1998-09-22",
+   "precision": "day",
+   "side": "negative",
+   "score": 62,
+   "category": "corruption",
+   "title": {
+    "en": "Cameroon ranked last of 85 countries in the Corruption Perceptions Index",
+    "fr": "Le Cameroun est classé dernier sur 85 pays à l'Indice de perception de la corruption"
+   },
+   "short": {
+    "en": "Last in corruption index",
+    "fr": "Dernier, indice de corruption"
+   },
+   "sources": [
+    {
+     "name": "irp.fas.org",
+     "url": "https://irp.fas.org/news/1998/09/98092203_clt.html",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2000-09-30",
+   "date": "2000-09-30",
+   "precision": "day",
+   "side": "positive",
+   "score": 74,
+   "category": "sport",
+   "title": {
+    "en": "Men's football team wins Cameroon's first Olympic gold medal",
+    "fr": "L'équipe masculine de football remporte la première médaille d'or olympique du Cameroun"
+   },
+   "short": {
+    "en": "Olympic football gold",
+    "fr": "Or olympique en football"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2002-10-10",
+   "date": "2002-10-10",
+   "precision": "day",
+   "side": "positive",
+   "score": 75,
+   "category": "diplomacy",
+   "title": {
+    "en": "International Court of Justice awards Bakassi to Cameroon",
+    "fr": "La Cour internationale de justice attribue Bakassi au Cameroun"
+   },
+   "short": {
+    "en": "Bakassi ruling",
+    "fr": "Arrêt Bakassi"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Bakassi",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2003-10-10",
+   "date": "2003-10-10",
+   "precision": "day",
+   "side": "neutral",
+   "score": 48,
+   "category": "economy",
+   "title": {
+    "en": "Chad-Cameroon oil pipeline inaugurated",
+    "fr": "Inauguration de l'oléoduc Tchad-Cameroun"
+   },
+   "short": {
+    "en": "Oil pipeline",
+    "fr": "Oléoduc Tchad-Cameroun"
+   },
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2003/10/10/chad-cameroon-oil-pipeline-opens",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "New revenue, with environmental and governance criticism.",
+    "fr": "De nouvelles recettes, mais des critiques sur l'environnement et la gouvernance."
+   }
+  },
+  {
+   "id": "s-2004-08-23",
+   "date": "2004-08-23",
+   "precision": "day",
+   "side": "positive",
+   "score": 58,
+   "category": "sport",
+   "title": {
+    "en": "Françoise Mbango wins Olympic triple jump gold in Athens",
+    "fr": "Françoise Mbango remporte l'or olympique du triple saut à Athènes"
+   },
+   "short": {
+    "en": "Mbango's Olympic gold",
+    "fr": "L'or de Mbango"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Athletics_at_the_2004_Summer_Olympics_%E2%80%93_Women%27s_triple_jump",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2006-05-01",
+   "date": "2006-05-01",
+   "precision": "day",
+   "side": "positive",
+   "score": 62,
+   "category": "economy",
+   "title": {
+    "en": "IMF and World Bank announce Cameroon has reached the HIPC completion point, unlocking debt relief",
+    "fr": "Le FMI et la Banque mondiale annoncent que le Cameroun atteint le point d'achèvement PPTE, ouvrant l'allègement de sa dette"
+   },
+   "short": {
+    "en": "Debt relief",
+    "fr": "Allègement de la dette"
+   },
+   "sources": [
+    {
+     "name": "imf.org",
+     "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr0685",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Date of the announcement; Paris Club gives 28 April 2006 (seen in search result only)"
+   }
+  },
+  {
+   "id": "s-2007-05-05",
+   "date": "2007-05-05",
+   "precision": "day",
+   "side": "negative",
+   "score": 64,
+   "category": "disaster",
+   "title": {
+    "en": "Kenya Airways Flight 507 crashes after take-off from Douala, killing 114",
+    "fr": "Le vol 507 de Kenya Airways s'écrase après son décollage de Douala : 114 morts"
+   },
+   "short": {
+    "en": "Flight 507",
+    "fr": "Vol 507"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Kenya_Airways_Flight_507",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2008-02-25",
+   "date": "2008-02-25",
+   "precision": "day",
+   "side": "negative",
+   "score": 74,
+   "category": "social",
+   "title": {
+    "en": "Deadly protests over living costs and presidential term limits",
+    "fr": "Manifestations meurtrières contre la vie chère et la fin de la limitation des mandats"
+   },
+   "short": {
+    "en": "February 2008 protests",
+    "fr": "Émeutes de février 2008"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2008_Cameroonian_anti-government_protests",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2008-08-14",
+   "date": "2008-08-14",
+   "precision": "day",
+   "side": "positive",
+   "score": 65,
+   "category": "diplomacy",
+   "title": {
+    "en": "Nigeria completes the handover of Bakassi to Cameroon",
+    "fr": "Le Nigeria achève la rétrocession de Bakassi au Cameroun"
+   },
+   "short": {
+    "en": "Bakassi handover",
+    "fr": "Rétrocession de Bakassi"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Bakassi",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2015-07-22",
+   "date": "2015-07-22",
+   "precision": "day",
+   "side": "negative",
+   "score": 62,
+   "category": "security",
+   "title": {
+    "en": "Twin suicide bombings hit Maroua",
+    "fr": "Un double attentat-suicide frappe Maroua"
+   },
+   "short": {
+    "en": "Maroua bombings",
+    "fr": "Attentats de Maroua"
+   },
+   "sources": [
+    {
+     "name": "voanews.com",
+     "url": "https://www.voanews.com/a/cameroon-twin-suicide-bombing/2873440.html",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Toll differs between sources"
+   }
+  },
+  {
+   "id": "s-2016-10-06",
+   "date": "2016-10-06",
+   "precision": "day",
+   "side": "negative",
+   "score": 93,
+   "category": "conflict",
+   "title": {
+    "en": "Lawyers' and teachers' strike opens the Anglophone Crisis",
+    "fr": "La grève des avocats et des enseignants ouvre la crise anglophone"
+   },
+   "short": {
+    "en": "Anglophone Crisis",
+    "fr": "Crise anglophone"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Anglophone_Crisis",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2016-10-21",
+   "date": "2016-10-21",
+   "precision": "day",
+   "side": "negative",
+   "score": 80,
+   "category": "disaster",
+   "title": {
+    "en": "Eséka train derailment kills at least 79",
+    "fr": "Le déraillement du train à Eséka fait au moins 79 morts"
+   },
+   "short": {
+    "en": "Eséka derailment",
+    "fr": "Déraillement d'Eséka"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2016_Es%C3%A9ka_train_derailment",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2017-02-05",
+   "date": "2017-02-05",
+   "precision": "day",
+   "side": "positive",
+   "score": 66,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon wins its fifth Africa Cup of Nations",
+    "fr": "Le Cameroun remporte sa cinquième Coupe d'Afrique des nations"
+   },
+   "short": {
+    "en": "Fifth AFCON title",
+    "fr": "Cinquième CAN"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2017_Africa_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2020-02-14",
+   "date": "2020-02-14",
+   "precision": "day",
+   "side": "negative",
+   "score": 74,
+   "category": "conflict",
+   "title": {
+    "en": "Ngarbuh massacre: 21 civilians killed",
+    "fr": "Massacre de Ngarbuh : 21 civils tués"
+   },
+   "short": {
+    "en": "Ngarbuh massacre",
+    "fr": "Massacre de Ngarbuh"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Ngarbuh_massacre",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2020-10-24",
+   "date": "2020-10-24",
+   "precision": "day",
+   "side": "negative",
+   "score": 74,
+   "category": "conflict",
+   "title": {
+    "en": "Gunmen kill pupils in a Kumba school",
+    "fr": "Des hommes armés tuent des élèves dans une école de Kumba"
+   },
+   "short": {
+    "en": "Kumba school attack",
+    "fr": "École de Kumba"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Kumba_school_massacre",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2021-03-27",
+   "date": "2021-03-27",
+   "precision": "day",
+   "side": "positive",
+   "score": 50,
+   "category": "diaspora",
+   "title": {
+    "en": "Francis Ngannou becomes UFC heavyweight champion",
+    "fr": "Francis Ngannou devient champion poids lourds de l'UFC"
+   },
+   "short": {
+    "en": "Ngannou champion",
+    "fr": "Ngannou champion"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Francis_Ngannou",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2022-01-09",
+   "date": "2022-01-09",
+   "precision": "day",
+   "side": "positive",
+   "score": 62,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon hosts the (2021) Africa Cup of Nations",
+    "fr": "Le Cameroun accueille la Coupe d'Afrique des nations (2021)"
+   },
+   "short": {
+    "en": "AFCON at home",
+    "fr": "CAN à domicile"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2021_Africa_Cup_of_Nations",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2022-01-24",
+   "date": "2022-01-24",
+   "precision": "day",
+   "side": "negative",
+   "score": 54,
+   "category": "disaster",
+   "title": {
+    "en": "Crowd crush at Olembe stadium kills at least eight",
+    "fr": "Une bousculade au stade d'Olembe fait au moins huit morts"
+   },
+   "short": {
+    "en": "Olembe crush",
+    "fr": "Bousculade d'Olembe"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2022_Yaound%C3%A9_stadium_crowd_crush",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2022-06-21",
+   "date": "2022-06-21",
+   "precision": "day",
+   "side": "negative",
+   "score": 58,
+   "category": "corruption",
+   "title": {
+    "en": "Glencore's UK unit pleads guilty to bribery, including in Cameroon",
+    "fr": "La filiale britannique de Glencore plaide coupable de corruption, notamment au Cameroun"
+   },
+   "short": {
+    "en": "Glencore bribery case",
+    "fr": "Affaire Glencore"
+   },
+   "sources": [
+    {
+     "name": "aljazeera.com",
+     "url": "https://www.aljazeera.com/news/2022/6/21/glencore-uk-subsidiary-pleads-guilty-to-bribery-in-africa",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2023-01-22",
+   "date": "2023-01-22",
+   "precision": "day",
+   "side": "negative",
+   "score": 68,
+   "category": "justice",
+   "title": {
+    "en": "Abducted journalist Martinez Zogo found dead",
+    "fr": "Le journaliste Martinez Zogo, enlevé, est retrouvé mort"
+   },
+   "short": {
+    "en": "Martinez Zogo",
+    "fr": "Martinez Zogo"
+   },
+   "sources": [
+    {
+     "name": "cpj.org",
+     "url": "https://cpj.org/2023/01/cameroonian-journalist-martinez-zogo-found-dead-following-abduction/",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2024-01-22",
+   "date": "2024-01-22",
+   "precision": "day",
+   "side": "positive",
+   "score": 66,
+   "category": "health",
+   "title": {
+    "en": "Cameroon launches routine malaria vaccination",
+    "fr": "Le Cameroun lance la vaccination de routine contre le paludisme"
+   },
+   "short": {
+    "en": "Malaria vaccine",
+    "fr": "Vaccin antipaludique"
+   },
+   "sources": [
+    {
+     "name": "afro.who.int",
+     "url": "https://www.afro.who.int/countries/cameroon/news/cameroon-kicks-malaria-vaccine-rollout",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "First country outside the pilot programme"
+   }
+  },
+  {
+   "id": "s-2024-03-14",
+   "date": "2024-03-14",
+   "precision": "day",
+   "side": "positive",
+   "score": 44,
+   "category": "diaspora",
+   "title": {
+    "en": "Achille Mbembe named Holberg Prize laureate",
+    "fr": "Achille Mbembe est désigné lauréat du prix Holberg"
+   },
+   "short": {
+    "en": "Mbembe, Holberg Prize",
+    "fr": "Mbembe, prix Holberg"
+   },
+   "sources": [
+    {
+     "name": "eurekalert.org",
+     "url": "https://www.eurekalert.org/news-releases/1037646",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2025-03-18",
+   "date": "2025-03-18",
+   "precision": "day",
+   "side": "positive",
+   "score": 56,
+   "category": "infrastructure",
+   "title": {
+    "en": "Last turbine of the 420 MW Nachtigal dam comes online",
+    "fr": "La dernière turbine du barrage de Nachtigal (420 MW) entre en service"
+   },
+   "short": {
+    "en": "Nachtigal dam",
+    "fr": "Barrage de Nachtigal"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Nachtigal_Hydroelectric_Power_Station",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2025-07-11",
+   "date": "2025-07-11",
+   "precision": "day",
+   "side": "positive",
+   "score": 46,
+   "category": "culture",
+   "title": {
+    "en": "Diy-Gid-Biy landscape of the Mandara Mountains becomes a World Heritage Site",
+    "fr": "Le paysage Diy-Gid-Biy des monts Mandara est inscrit au patrimoine mondial"
+   },
+   "short": {
+    "en": "Mandara heritage",
+    "fr": "Monts Mandara, UNESCO"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2025_in_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2025-10-26",
+   "date": "2025-10-26",
+   "precision": "day",
+   "side": "negative",
+   "score": 84,
+   "category": "politics",
+   "title": {
+    "en": "Protesters killed in Douala in the disputed presidential election crisis",
+    "fr": "Des manifestants sont tués à Douala dans la crise de la présidentielle contestée"
+   },
+   "short": {
+    "en": "Post-election killings",
+    "fr": "Morts postélectorales"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2025_in_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Vote 12 Oct, result 27 Oct; national tolls disputed"
+   }
+  },
+  {
+   "id": "s-2025-12-01",
+   "date": "2025-12-01",
+   "precision": "day",
+   "side": "negative",
+   "score": 60,
+   "category": "justice",
+   "title": {
+    "en": "Opposition leader Anicet Ekane dies in detention",
+    "fr": "L'opposant Anicet Ekane meurt en détention"
+   },
+   "short": {
+    "en": "Anicet Ekane dies",
+    "fr": "Mort d'Anicet Ekane"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/Anicet_Ekane",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2026-04-15",
+   "date": "2026-04-15",
+   "precision": "day",
+   "side": "neutral",
+   "score": 56,
+   "category": "religion",
+   "title": {
+    "en": "Pope Leo XIV begins a visit to Cameroon, including Bamenda",
+    "fr": "Le pape Léon XIV entame une visite au Cameroun, dont Bamenda"
+   },
+   "short": {
+    "en": "Pope's visit",
+    "fr": "Visite du pape"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2026_in_Cameroon",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "reason": {
+    "en": "A major visit whose effect on the country is open to interpretation.",
+    "fr": "Une visite majeure dont l'effet sur le pays reste ouvert à l'interprétation."
+   }
+  },
+  {
+   "id": "s-2026-08-16",
+   "date": "2026-08-16",
+   "precision": "day",
+   "side": "positive",
+   "score": 70,
+   "category": "sport",
+   "title": {
+    "en": "Cameroon wins the Women's Africa Cup of Nations for the first time",
+    "fr": "Le Cameroun remporte pour la première fois la CAN féminine"
+   },
+   "short": {
+    "en": "First women's AFCON",
+    "fr": "Première CAN féminine"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2026_Women%27s_Africa_Cup_of_Nations_final",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed"
+  },
+  {
+   "id": "s-2026-12-26",
+   "date": "2026-12-26",
+   "precision": "day",
+   "side": "negative",
+   "score": 68,
+   "category": "disaster",
+   "title": {
+    "en": "Crowd crush before a concert in Yaoundé kills at least 21",
+    "fr": "Une bousculade avant un concert à Yaoundé fait au moins 21 morts"
+   },
+   "short": {
+    "en": "Yaoundé crowd crush",
+    "fr": "Bousculade de Yaoundé"
+   },
+   "sources": [
+    {
+     "name": "en.wikipedia.org",
+     "url": "https://en.wikipedia.org/wiki/2026_Yaound%C3%A9_crowd_crush",
+     "lang": "en"
+    }
+   ],
+   "origin": "seed",
+   "note": {
+    "en": "Toll provisional"
+   },
+   "match": [
+    "tiakola",
+    "bousculade",
+    "crowd crush",
+    "stampede"
+   ],
+   "match_days": 21
+  }
+ ],
+ "links": [
+  {
+   "a": "s-1948-04-10",
+   "b": "s-1955-07-13",
+   "type": "follow"
+  },
+  {
+   "a": "s-1955-07-13",
+   "b": "s-1958-09-13",
+   "type": "follow"
+  },
+  {
+   "a": "s-1958-09-13",
+   "b": "s-1960-11-03",
+   "type": "follow"
+  },
+  {
+   "a": "s-1960-11-03",
+   "b": "s-1971-01-15",
+   "type": "follow"
+  },
+  {
+   "a": "s-1884-07-14",
+   "b": "s-1914-08-08",
+   "type": "follow"
+  },
+  {
+   "a": "s-1884-07-14",
+   "b": "s-1916-03",
+   "type": "follow"
+  },
+  {
+   "a": "s-1896",
+   "b": "s-1931",
+   "type": "actor"
+  },
+  {
+   "a": "s-1960-01-01",
+   "b": "s-1961-10-01",
+   "type": "follow"
+  },
+  {
+   "a": "s-1961-10-01",
+   "b": "s-1972-05-20",
+   "type": "follow"
+  },
+  {
+   "a": "s-1972-05-20",
+   "b": "s-2016-10-06",
+   "type": "background"
+  },
+  {
+   "a": "s-2016-10-06",
+   "b": "s-2020-02-14",
+   "type": "part"
+  },
+  {
+   "a": "s-2016-10-06",
+   "b": "s-2020-10-24",
+   "type": "part"
+  },
+  {
+   "a": "s-1982-11-06",
+   "b": "s-1984-04-06",
+   "type": "follow"
+  },
+  {
+   "a": "s-1990-12-19",
+   "b": "s-1992-10-11",
+   "type": "follow"
+  },
+  {
+   "a": "s-2002-10-10",
+   "b": "s-2008-08-14",
+   "type": "follow"
+  },
+  {
+   "a": "s-2022-01-09",
+   "b": "s-2022-01-24",
+   "type": "part"
+  },
+  {
+   "a": "s-2025-10-26",
+   "b": "s-2025-12-01",
+   "type": "background"
+  },
+  {
+   "a": "s-1984-03-18",
+   "b": "s-2017-02-05",
+   "type": "series"
+  },
+  {
+   "a": "s-1960-01-01",
+   "b": "s-1960-09-20",
+   "type": "follow"
+  }
+ ]
+}

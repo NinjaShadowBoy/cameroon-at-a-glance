@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+dist
+data/raw
+data/held.json
+# full of stories still waiting for review, and press excerpts: never publish
+data/history.json
+data/articles.json
+data/decisions.json
+data/*.log
+.env
