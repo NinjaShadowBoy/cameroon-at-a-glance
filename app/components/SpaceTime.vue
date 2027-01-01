@@ -3,7 +3,7 @@ import type { Link, TimelineEvent } from '#shared/types'
 import { around, DEPTH, LANES, START } from '~/space/place'
 import { World, type Tag } from '~/space/world'
 
-const props = defineProps<{ events: TimelineEvent[], links: Link[], now: number }>()
+const props = defineProps<{ events: TimelineEvent[], links: Link[], now: number, only: Set<string> | null }>()
 const selected = defineModel<string | null>('selected', { required: true })
 const emit = defineEmits<{ failed: [] }>()
 const { t, locale } = useI18n()
@@ -30,6 +30,7 @@ onMounted(async () => {
     if (!calm) world.toTime(Date.UTC(1984, 0, 1), true)
     world.toTime(props.now)
   }
+  if (props.only) world.filter(props.only)
 })
 onBeforeUnmount(() => world?.dispose())
 useEventListener(document, 'visibilitychange', () => document.hidden ? world?.stop() : world?.start())
@@ -38,6 +39,8 @@ watch(selected, (id) => {
   if (!world) return
   if (id) { touched.value = true; world.selected = id; world.focus(id) } else world.blur()
 })
+
+watch(() => props.only, ids => { touched.value = true; world?.filter(ids) })
 
 function moved(time: number, deep: number, at: number) {
   const y = new Date(time).getUTCFullYear(), z = Math.round(deep)
@@ -62,7 +65,7 @@ function drawTags(all: Tag[]) {
     if (n >= max) break
     if (g.alpha < 0.3 || g.r < (small ? 7 : 8) || g.r > height.value * 0.45) continue
     // small stars stay anonymous until they are close or pointed at
-    if ((g.star.e.origin === 'openalex' || (g.star.e.score < 38 && !g.star.e.photo && g.r < 26)) && g.star.e.id !== world?.hot) continue
+    if ((!props.only && (g.star.e.origin === 'openalex' || (g.star.e.score < 38 && !g.star.e.photo && g.r < 26))) && g.star.e.id !== world?.hot) continue
     const size = g.r > 46 ? 17 : g.r > 20 ? 15 : 13
     let s = pick(g.star.e.short ?? g.star.e.title)
     if (s.length > 34) s = `${s.slice(0, 33).trimEnd()}…`

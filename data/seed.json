@@ -796,7 +796,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-0d450db3f8"
+   ]
   },
   {
    "id": "s-1987",
@@ -968,7 +971,10 @@
    "reason": {
     "en": "First multiparty presidential vote, but with fraud accusations.",
     "fr": "Première présidentielle multipartite, mais avec des accusations de fraude."
-   }
+   },
+   "replaces": [
+    "w-5e5c2a6bd9"
+   ]
   },
   {
    "id": "s-1994-01-11",
@@ -1019,7 +1025,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-b1ae772c2e"
+   ]
   },
   {
    "id": "s-1998-02-14",
@@ -1519,7 +1528,10 @@
      "lang": "fr"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "a-8794dfe8aa"
+   ]
   },
   {
    "id": "s-2016-10-06",
@@ -1567,7 +1579,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-76a2d1c881"
+   ]
   },
   {
    "id": "s-2017-01",
@@ -1976,7 +1991,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-589d6bebc6"
+   ]
   },
   {
    "id": "s-2022-06-21",
@@ -2195,7 +2213,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-445a1b6038"
+   ]
   },
   {
    "id": "s-2025-10-26",
@@ -2222,7 +2243,10 @@
    "origin": "seed",
    "note": {
     "en": "Vote 12 Oct, result 27 Oct; national tolls disputed"
-   }
+   },
+   "replaces": [
+    "w-127718708c"
+   ]
   },
   {
    "id": "s-2025-12-01",
@@ -2274,7 +2298,10 @@
    "reason": {
     "en": "A major visit whose effect on the country is open to interpretation.",
     "fr": "Une visite majeure dont l'effet sur le pays reste ouvert à l'interprétation."
-   }
+   },
+   "replaces": [
+    "w-016890ac92"
+   ]
   },
   {
    "id": "s-2026-08-16",
@@ -2298,7 +2325,10 @@
      "lang": "en"
     }
    ],
-   "origin": "seed"
+   "origin": "seed",
+   "replaces": [
+    "w-0637bcb274"
+   ]
   },
   {
    "id": "s-2026-12-26",

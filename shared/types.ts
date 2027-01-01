@@ -1,9 +1,12 @@
+import type { Theme } from './themes'
+
 export type Lane = 'positive' | 'neutral' | 'negative'
 export type Precision = 'day' | 'month' | 'year'
 export type Text = { en?: string, fr?: string }
 export interface Source { name: string, url: string, lang: 'en' | 'fr', title?: string, date?: string }
 /** Free-licence image: /photos/<key>-s.webp (256 px square) and /photos/<key>.webp. Credit must be shown. */
-export interface Photo { key: string, by: string, licence: string, url: string }
+/** `of`: what it shows, when that is not the event itself. */
+export interface Photo { key: string, by: string, licence: string, url: string, of?: Text }
 export interface TimelineEvent {
   id: string
   date: string
@@ -12,6 +15,7 @@ export interface TimelineEvent {
   /** 0-100, drives node size. Impact and coverage, never guilt. */
   score: number
   category: string
+  theme?: Theme
   title: Text
   short?: Text
   note?: Text

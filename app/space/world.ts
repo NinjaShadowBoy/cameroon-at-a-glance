@@ -57,12 +57,14 @@ export class World {
   private v = { z: 0 }
   selected: string | null = null
   hot: string | null = null
+  /** Only these events are in the sky; null shows all. */
+  only: Set<string> | null = null
 
   constructor(canvas: HTMLCanvasElement, private events: TimelineEvent[], private links: Link[], private now: number, private calm: boolean, private hooks: Hooks) {
     this.renderer = new WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' })
     this.ratio = Math.min(devicePixelRatio, 1.75)
     this.renderer.setClearColor('#03040a')
-    this.starMat = new ShaderMaterial({ vertexShader: glsl.star.vertex, fragmentShader: glsl.star.fragment, transparent: true, depthWrite: false, blending: AdditiveBlending, uniforms: { time: { value: 0 }, scale: { value: 1 }, calm: { value: calm ? 1 : 0 } } })
+    this.starMat = new ShaderMaterial({ vertexShader: glsl.star.vertex, fragmentShader: glsl.star.fragment, transparent: true, depthWrite: false, blending: AdditiveBlending, uniforms: { time: { value: 0 }, scale: { value: 1 }, calm: { value: calm ? 1 : 0 }, hush: { value: 0 } } })
     this.scene.add(...this.lanes)
     this.buildSky()
     this.buildPools()
@@ -71,7 +73,7 @@ export class World {
   private cloud(rows: { x: number, y: number, z: number, size: number, tint: Color, seed: number, soft: number }[]) {
     const g = new BufferGeometry(), f = (k: number, get: (r: typeof rows[0]) => number[]) => new BufferAttribute(new Float32Array(rows.flatMap(get)), k)
     g.setAttribute('position', f(3, r => [r.x, r.y, r.z])); g.setAttribute('tint', f(3, r => r.tint.toArray()))
-    g.setAttribute('size', f(1, r => [r.size])); g.setAttribute('seed', f(1, r => [r.seed])); g.setAttribute('soft', f(1, r => [r.soft]))
+    g.setAttribute('size', f(1, r => [r.size])); g.setAttribute('seed', f(1, r => [r.seed])); g.setAttribute('soft', f(1, r => [r.soft])); g.setAttribute('keep', f(1, () => [1]))
     const p = new Points(g, this.starMat)
     p.frustumCulled = false
     return p
@@ -138,6 +140,7 @@ export class World {
       this.lanes[lane]!.add(c)
       return c
     })
+    this.mark()
   }
 
   private portrait: boolean | null = null
@@ -213,7 +216,30 @@ export class World {
   /** The next notable event on this timeline, for keyboard travel. */
   step(dir: 1 | -1) {
     const lane = ((Math.round(this.at.lane) % 3) + 3) % 3, from = this.selected ? this.byId.get(this.selected)?.z ?? this.at.z : this.at.z + AHEAD
-    return this.stars.filter(s => s.lane === lane && (s.e.score >= 45 || s.e.photo) && (s.z - from) * dir > 0.01).sort((a, b) => (a.z - b.z) * dir)[0]?.e.id ?? null
+    return this.stars.filter(s => s.lane === lane && (this.only ? this.only.has(s.e.id) : s.e.score >= 45 || s.e.photo) && (s.z - from) * dir > 0.01).sort((a, b) => (a.z - b.z) * dir)[0]?.e.id ?? null
+  }
+
+  /** Dim everything outside a theme, then make sure something of it is in view. */
+  filter(ids: Set<string> | null) {
+    const hush = this.starMat.uniforms.hush!
+    gsap.killTweensOf(hush)
+    if (!ids) { this.only = null; if (this.calm) hush.value = 0; else gsap.to(hush, { value: 0, duration: 0.6 }); return }
+    this.only = ids
+    this.mark()
+    if (this.calm) hush.value = 1; else gsap.fromTo(hush, { value: 0 }, { value: 1, duration: 0.6 })
+    if (this.selected) return
+    const mine = this.stars.filter(s => ids.has(s.e.id)), here = ((Math.round(this.at.lane) % 3) + 3) % 3
+    let lane = here
+    if (!mine.some(s => s.lane === here)) { lane = [0, 1, 2].sort((a, b) => mine.filter(s => s.lane === b).length - mine.filter(s => s.lane === a).length)[0]!; this.toLane(Math.round(this.at.lane) + around(lane, here)) }
+    const z = this.at.z + AHEAD, near = mine.filter(s => s.lane === lane).sort((a, b) => Math.abs(a.z - z) - Math.abs(b.z - z))[0]
+    if (near && (near.z < this.at.z + 3 || near.z > this.at.z + 45)) this.toTime(near.t)
+  }
+  private mark() {
+    this.clouds.forEach((c, lane) => {
+      const keep = c.geometry.getAttribute('keep') as BufferAttribute
+      this.stars.filter(s => s.lane === lane).forEach((s, i) => keep.setX(i, !this.only || this.only.has(s.e.id) ? 1 : 0))
+      keep.needsUpdate = true
+    })
   }
 
   point(x: number, y: number) { this.pointer.set(x / this.w * 2 - 1, 1 - y / this.h * 2) }
@@ -276,11 +302,13 @@ export class World {
     for (const s of this.stars) {
       const d = s.z - this.at.z
       if (d < 1 || d > 260) continue
+      const kept = !this.only || this.only.has(s.e.id) ? 1 : 1 - this.starMat.uniforms.hush!.value
+      if (kept < 0.02) continue
       this.where(s, v)
       if (Math.abs(v.x - this.at.x) > d * 2.2 + 20) continue
       v.project(this.camera)
       const r = s.r * k / d, far = 40 + s.r * 4.6 * 46
-      out.push({ star: s, x: (v.x + 1) / 2 * this.w, y: (1 - v.y) / 2 * this.h, r, alpha: clamp((far - d) / (far * 0.6), 0, 1) * clamp((d - 1.5) / 4, 0, 1) })
+      out.push({ star: s, x: (v.x + 1) / 2 * this.w, y: (1 - v.y) / 2 * this.h, r, alpha: clamp((far - d) / (far * 0.6), 0, 1) * clamp((d - 1.5) / 4, 0, 1) * kept })
     }
     this.seen = out.sort((a, b) => b.r - a.r)
     // an open event must never be mistaken for a neighbour's photo: those in the way, or as prominent, step aside
@@ -359,7 +387,7 @@ export class World {
     const vis = new Map(this.seen.map(t => [t.star.e.id, t])), list: { key: string, a: Star, b: Star, on: boolean, w: number }[] = []
     for (const l of this.links) {
       const a = this.byId.get(l.a), b = this.byId.get(l.b), va = vis.get(l.a), vb = vis.get(l.b)
-      if (!a || !b || !(va || vb)) continue
+      if (!a || !b || !(va || vb) || (this.only && !(this.only.has(l.a) && this.only.has(l.b)))) continue
       const on = [l.a, l.b].some(i => i === this.selected || i === this.hot)
       // with one event open, only its own arcs matter
       if (!on && (this.selected || a.z < this.at.z + 2 || b.z < this.at.z + 2)) continue

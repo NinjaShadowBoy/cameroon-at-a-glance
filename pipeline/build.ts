@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import type { Article, Dataset, Lane, Link, Photo, TimelineEvent } from '../shared/types'
 import { DATA, hid, load, norm, ROOT, save } from './common'
 import * as rules from './rules'
+import { themeOf, type Theme } from '../shared/themes'
 
 const STOP = new Set('avec dans pour plus sans cette leur leurs entre apres avant sont elle nous vous comme mais tout tous fait etre from with that this have after over into their will says said about more than been were cameroun cameroon camerounais camerounaise cameroonian'.split(' '))
 export const tokens = (s: string) => new Set((norm(s).match(/[a-z0-9]{4,}/g) ?? []).filter(w => !STOP.has(w)).map(w => w.slice(0, 7)))
@@ -54,6 +55,8 @@ export function build() {
   const articles = load<Article[]>(join(DATA, 'articles.json'), [])
   const decisions = load<Record<string, 'approve' | 'reject'>>(join(DATA, 'decisions.json'), {})
 
+  // where keywords got the subject wrong
+  const themes = load<Record<string, Theme>>(join(DATA, 'themes.json'), {})
   const photos = load<Record<string, Photo>>(join(DATA, 'photos.json'), {})
 
   // coverage of an event we already have is attached to it, not turned into a new node
@@ -75,7 +78,7 @@ export function build() {
     if (decisions[e.id] === 'reject') continue
     if (e.hold && decisions[e.id] !== 'approve') { held.push(e); continue }
     const { hold, match, match_days, replaces, ...pub } = e
-    events.push(photos[e.id] ? { ...pub, photo: photos[e.id] } : pub)
+    events.push({ ...pub, theme: themes[e.id] ?? themeOf(e), ...(photos[e.id] ? { photo: photos[e.id] } : {}) })
   }
   events.sort((a, b) => a.date.localeCompare(b.date))
 

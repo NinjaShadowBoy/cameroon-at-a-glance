@@ -21,7 +21,9 @@ Three timelines sit side by side (bright, dark, grey; `positive`, `negative`, `n
     pipeline/rules.ts     keyword lanes and the "hold for a person" list; the piece an AI classifier replaces
     pipeline/build.ts     groups articles into events, scores them -> public/data/events.json
     data/seed.json        60 major events, bilingual, chosen and scored with AI; not yet reviewed by a person
-    pipeline/photos.ts    matches events to pictures (data/photo_articles.json), minus data/photo_skip.json
+    pipeline/photos.ts    matches events to pictures (data/photo_articles.json), minus data/photo_skip.json;
+                          data/photo_topics.json illustrates the rest by subject, captioned with what the picture really shows
+    shared/themes.ts      the themes of the filter; data/themes.json corrects single events
     app/space/place.ts    where each event sits; world.ts draws it (Three.js, GSAP); shaders.ts stars, photo planets, lightning, grid
     app/components/SpaceTime.vue  gestures, labels, time rail
 

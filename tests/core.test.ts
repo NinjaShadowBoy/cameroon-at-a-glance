@@ -4,6 +4,7 @@ import { cluster, toEvent } from '../pipeline/build'
 import { parse } from '../pipeline/collect'
 import { clean, safeUrl } from '../pipeline/common'
 import { holdReasons, lane } from '../pipeline/rules'
+import { THEMES, themeOf } from '../shared/themes'
 import type { Article, TimelineEvent } from '../shared/types'
 
 const art = (title: string, source = 'A', date = '2026-12-20T10:00:00Z', lead = ''): Article => ({ url: `https://x.test/${encodeURIComponent(title + source)}`, title, lead, date, source, lang: 'fr' })
@@ -78,5 +79,26 @@ describe('space', async () => {
     const p = events.filter(e => e.photo)
     expect(p.length).toBeGreaterThan(20)
     for (const e of p) { expect(e.photo!.licence && e.photo!.by && e.photo!.url).toBeTruthy(); expect(await Bun.file(new URL(`../public/photos/${e.photo!.key}-s.webp`, import.meta.url)).exists()).toBe(true) }
+  })
+})
+
+describe('themes', () => {
+  const award = (en: string) => themeOf({ category: 'award', title: { en: `Someone receives: ${en}` } })
+  test('prizes are filed by what they reward', () => {
+    expect(award('gold medal')).toBe('sport')
+    expect(award('Prix Goncourt des Lycéens')).toBe('culture')
+    expect(award('Fellow of the African Academy of Sciences')).toBe('science')
+    expect(award('International Women of Courage Award')).toBe('society')
+  })
+  test('every published event has a theme, and every theme has events', async () => {
+    const { events } = await Bun.file(new URL('../public/data/events.json', import.meta.url)).json() as { events: TimelineEvent[] }
+    expect(events.every(e => THEMES.includes(e.theme!))).toBe(true)
+    expect(THEMES.every(t => events.some(e => e.theme === t))).toBe(true)
+  })
+  test('illustrations say what they show in both languages, and point to real files', async () => {
+    const t = await Bun.file(new URL('../data/photo_topics.json', import.meta.url)).json() as { files: Record<string, { file: string, of: { en: string, fr: string } }>, events: Record<string, string>, topics: { match: string, show: string[] }[] }
+    for (const f of Object.values(t.files)) expect(f.file && f.of.en && f.of.fr).toBeTruthy()
+    for (const k of [...Object.values(t.events), ...t.topics.flatMap(x => x.show)]) expect(t.files[k]).toBeTruthy()
+    for (const x of t.topics) expect(() => new RegExp(x.match, 'i')).not.toThrow()
   })
 })

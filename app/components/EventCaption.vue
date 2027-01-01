@@ -31,7 +31,7 @@ const related = computed(() => {
     <p class="mt-4 flex flex-wrap gap-x-4 gap-y-1">
       <a v-for="s in outlets" :key="s.url" :href="s.url" target="_blank" rel="noopener noreferrer nofollow" class="inline-flex min-h-8 items-center underline decoration-white/40 underline-offset-4 hover:decoration-white">{{ s.name.replace(/^\w+\.wikipedia\.org$/, 'Wikipedia') }}</a>
     </p>
-    <p v-if="event.photo" class="mt-2 text-[13px] text-white/50"><a :href="event.photo.url" target="_blank" rel="noopener noreferrer" class="hover:underline">{{ t('photo') }} {{ event.photo.by }}, {{ event.photo.licence }}</a></p>
+    <p v-if="event.photo" class="mt-2 text-[13px] text-white/50"><a :href="event.photo.url" target="_blank" rel="noopener noreferrer" class="hover:underline">{{ event.photo.of ? `${pick(event.photo.of)}. ` : '' }}{{ t('photo') }} {{ event.photo.by }}, {{ event.photo.licence }}</a></p>
 
     <div class="-ml-2 mt-3 flex gap-1">
       <UButton icon="i-lucide-arrow-up" color="neutral" variant="ghost" size="xl" :aria-label="t('later')" @click="$emit('step', -1)" />

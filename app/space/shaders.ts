@@ -6,8 +6,8 @@ float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
 
 export const star = {
   vertex: /* glsl */`
-    attribute float size; attribute float seed; attribute vec3 tint; attribute float soft;
-    uniform float time, scale, calm;
+    attribute float size; attribute float seed; attribute vec3 tint; attribute float soft; attribute float keep;
+    uniform float time, scale, calm, hush;
     varying vec3 vTint; varying float vA; varying float vSoft;
     void main(){
       vec4 p = modelViewMatrix * vec4(position, 1.);
@@ -15,7 +15,7 @@ export const star = {
       float tw = 1. + (1. - calm) * .22 * sin(time * (1. + fract(seed) * 2.) + seed * 40.);
       gl_PointSize = clamp(size * tw * scale / max(d, .1), 0., 900.);
       // small stars fade early, great ones are seen from far away; all fade out just before the camera passes
-      vA = smoothstep(40. + size * 46., 12. + size * 12., d) * smoothstep(.6, 5., d);
+      vA = smoothstep(40. + size * 46., 12. + size * 12., d) * smoothstep(.6, 5., d) * mix(1., keep, hush);
       vTint = tint; vSoft = soft;
       gl_Position = projectionMatrix * p;
     }`,
