@@ -11,7 +11,7 @@ import * as glsl from './shaders'
 const SKY = [
   { star: '#ffc85a', alt: '#8dffc9', a: '#c9721a', b: '#0f7a5c', grid: '#e0a03c' },
   { star: '#ff5d6c', alt: '#c77dff', a: '#a8142f', b: '#4a1a8c', grid: '#e0405a' },
-  { star: '#8fc7ff', alt: '#e6f0ff', a: '#1d4f9c', b: '#27687e', grid: '#4f8fd6' }
+  { star: '#c3ccd8', alt: '#f2f5fa', a: '#4d5664', b: '#38424f', grid: '#8b96a6' }
 ].map(s => Object.fromEntries(Object.entries(s).map(([k, v]) => [k, new Color(v)])) as Record<'star' | 'alt' | 'a' | 'b' | 'grid', Color>)
 
 const FOV = 58, ORBS = 26, BOLTS = 9, SIGNS = 12, FLOOR = -9, AHEAD = 13

@@ -1,7 +1,7 @@
 # Cameroon at a glance (prototype)
 
 Cameroon's history as a flight through space: depth is time, today is in front of you and 1884 far behind it.
-Three timelines sit side by side (positive, negative, neutral); swipe sideways to change. Bigger events are bigger and bend the grid.
+Three timelines sit side by side (bright, dark, grey; `positive`, `negative`, `neutral` in the code); swipe sideways to change. Bigger events are bigger and bend the grid.
 
 ## Run
 
