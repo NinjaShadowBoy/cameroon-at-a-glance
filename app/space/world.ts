@@ -18,7 +18,7 @@ const FOV = 58, ORBS = 26, BOLTS = 9, SIGNS = 12, FLOOR = -9, AHEAD = 13
 const ICE = new Color('#7fd4ff')
 const clamp = (v: number, a: number, b: number) => Math.min(b, Math.max(a, v))
 
-export interface Tag { star: Star, x: number, y: number, r: number, alpha: number }
+export interface Tag { star: Star, x: number, y: number, r: number, alpha: number, veiled?: boolean }
 export interface Hooks { tags: (t: Tag[]) => void, moved: (time: number, depth: number, lane: number) => void }
 
 interface Bolt { mesh: Mesh<BufferGeometry, ShaderMaterial>, next: number, key: string }
@@ -220,7 +220,7 @@ export class World {
 
   hit(x: number, y: number, reach: number): string | null {
     let best: string | null = null, top = reach
-    for (const t of this.seen) { const d = Math.hypot(t.x - x, t.y - y) - t.r; if (d < top && t.alpha > 0.15) { top = Math.max(d, -t.r * 0.01); best = t.star.e.id } }
+    for (const t of this.seen) { if (t.veiled) continue; const d = Math.hypot(t.x - x, t.y - y) - t.r; if (d < top && t.alpha > 0.15) { top = Math.max(d, -t.r * 0.01); best = t.star.e.id } }
     return best
   }
 
@@ -283,6 +283,14 @@ export class World {
       out.push({ star: s, x: (v.x + 1) / 2 * this.w, y: (1 - v.y) / 2 * this.h, r, alpha: clamp((far - d) / (far * 0.6), 0, 1) * clamp((d - 1.5) / 4, 0, 1) })
     }
     this.seen = out.sort((a, b) => b.r - a.r)
+    // an open event must never be mistaken for a neighbour's photo: those in the way, or as prominent, step aside
+    const open = this.selected ? out.find(t => t.star.e.id === this.selected) : undefined
+    if (!open) return
+    for (const t of out) {
+      if (t === open || !t.star.e.photo) continue
+      const gap = Math.hypot(t.x - open.x, t.y - open.y) - t.r - open.r
+      t.veiled = gap < open.r * 0.35 || (t.r > open.r * 0.4 && !this.links.some(l => (l.a === open.star.e.id && l.b === t.star.e.id) || (l.b === open.star.e.id && l.a === t.star.e.id)))
+    }
   }
 
   private drawFabric() {
@@ -314,13 +322,14 @@ export class World {
         o = this.orbs.find(o => !o.id)
         if (!o) break
         o.id = id; o.mesh.visible = true; o.mesh.material.uniforms.ready!.value = 0
+        o.mesh.material.uniforms.alpha!.value = t.veiled ? 0 : t.alpha
         o.mesh.material.uniforms.map!.value = this.texture(s.e.photo!.key)
         o.mesh.material.uniforms.tint!.value.copy(SKY[s.lane]!.star)
       }
       const u = o.mesh.material.uniforms, hot = id === this.hot || id === this.selected ? 1 : 0
       u.hot!.value += (hot - u.hot!.value) * Math.min(1, dt * 10)
       if ((u.map!.value as Texture).image) u.ready!.value = Math.min(1, u.ready!.value + dt * 3)
-      u.alpha!.value = t.alpha; u.time!.value = time
+      u.alpha!.value = t.veiled || u.alpha!.value < t.alpha - 0.05 ? u.alpha!.value + ((t.veiled ? 0 : t.alpha) - u.alpha!.value) * Math.min(1, dt * 7) : t.alpha; u.time!.value = time
       this.where(s, o.mesh.position)
       u.look!.value.set((this.at.x + this.pointer.x - o.mesh.position.x) * 0.06, (this.at.y + this.pointer.y - o.mesh.position.y) * 0.06).clampLength(0, 1)
       o.mesh.scale.setScalar(s.r * (1 + 0.05 * u.hot!.value))
